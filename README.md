@@ -37,7 +37,7 @@ At-Risk is the positive class throughout tuning and evaluation.
 4. Statistical tests for selected group differences and categorical associations.
 5. Intake-time feature engineering.
 6. Leakage-aware preprocessing using scikit-learn pipelines.
-7. Model development with Logistic Regression and Random Forest; optional XGBoost experiment.
+7. Model development with Logistic Regression and Random Forest.
 8. Training-only cross-validation for model selection.
 9. Random and chronological holdout evaluation.
 10. Model interpretation, business considerations and limitations.
