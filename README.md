@@ -61,7 +61,7 @@ Imputation, scaling and categorical encoding are implemented inside scikit-learn
 
 ## Models and validation
 
-The notebook evaluates Logistic Regression and Random Forest, with XGBoost as an optional experiment when installed. Hyperparameter selection uses F1 for the At-Risk class (class 1).
+The notebook compares Logistic Regression and Random Forest. Hyperparameter selection uses F1 for the At-Risk class (class 1).
 
 - **Stratified random holdout:** estimates performance when training and test records are sampled from the same historical period.
 - **Chronological holdout:** trains on earlier interactions and evaluates on a later period. The selected model family is tuned using only the earlier chronological training segment.
